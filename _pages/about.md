@@ -54,6 +54,10 @@ My current research focuses on artificial intelligence, multimodal learning, mul
   P Lin, Y Han, X Li, W Ji, F Feng, X Wang  
   *AAAI 2026* (CCF-A)
 
+- **Triple Alignment Strategies for Zero-shot Phrase Grounding under Weak Supervision**  
+  P Lin, , R Li, Y Ji, Z Yu, F Feng, X Wang  
+  *ACM MM 2024* (CCF-A)
+
 - **ANINet: A Deep Neural Network for Skull Ancestry Estimation**  
   P Lin, S Xu, Y Ji, W Yang, X Liu, G Geng, S Wang  
   *BMC Bioinformatics* **22**(1), 550 (JCR Top Journal)
@@ -70,7 +74,7 @@ My current research focuses on artificial intelligence, multimodal learning, mul
 
 ### Academic Service
 
-- Reviewer for: *AAAI*, *ACM MM*, *ICASSP*, *BIBM*, *Neurocomputing*
+- Reviewer for: *AAAI*, *ACM MM*, *ICASSP*
 - Student Member of CCF, IEEE
 
 ---
