@@ -7,27 +7,34 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
+# 主导航
 main:
   - title: "Publications"
-    url: /publications/
+    url: "/publications/"
+  - title: "中文"
+    url: "/zhongwen/"
 
-  - title: "Talks"
-    url: /talks/    
+# main:
+#   - title: "Publications"
+#     url: /publications/
 
-  - title: "Teaching"
-    url: /teaching/    
+#   - title: "Talks"
+#     url: /talks/    
+
+#   - title: "Teaching"
+#     url: /teaching/    
     
-  - title: "Portfolio"
-    url: /portfolio/
+#   - title: "Portfolio"
+#     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
+#   - title: "Blog Posts"
+#     url: /year-archive/
     
-  - title: "CV"
-    url: /cv/
+#   - title: "CV"
+#     url: /cv/
     
-  # - title: "CV"
-  #   url: /cv-json/
+#   # - title: "CV"
+#   #   url: /cv-json/
     
-  - title: "Guide"
-    url: /markdown/
+#   - title: "Guide"
+#     url: /markdown/
